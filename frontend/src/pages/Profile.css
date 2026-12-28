@@ -1,0 +1,128 @@
+.profile-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #e8f8f5, #f4f7fb);
+  font-family: Arial, sans-serif;
+}
+
+.profile-card {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+.profile-logo {
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.profile-logo span {
+  color: #16a085;
+}
+
+.profile-avatar {
+  width: 85px;
+  height: 85px;
+  margin: 0 auto 20px;
+  background: #e5f8f2;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+}
+
+.profile-card h1 {
+  color: #172033;
+  font-size: 28px;
+}
+
+.profile-subtitle {
+  color: #8490a2;
+  margin: 10px 0 30px;
+}
+
+.profile-information {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.profile-item {
+  padding: 15px;
+  border-bottom: 1px solid #edf0f3;
+}
+
+.profile-item label {
+  color: #8490a2;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.profile-item p {
+  color: #172033;
+  font-size: 15px;
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+
+.profile-dashboard-button,
+.profile-logout-button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.profile-dashboard-button {
+  background: #16a085;
+  color: white;
+}
+
+.profile-logout-button {
+  background: #fff0f0;
+  color: #d93025;
+  border: none;
+}
+
+.profile-dashboard-button:hover {
+  background: #117a65;
+}
+
+.profile-logout-button:hover {
+  background: #ffe0e0;
+}
+
+.profile-error {
+  background: #ffe4e4;
+  color: #d93025;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.profile-loading {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: #16a085;
+}
+
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 28px 20px;
+  }
+}

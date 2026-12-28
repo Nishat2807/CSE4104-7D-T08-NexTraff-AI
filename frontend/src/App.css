@@ -1,0 +1,459 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f9fc;
+  color: #172033;
+}
+
+.app {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Navbar */
+
+.navbar {
+  height: 80px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: #172033;
+}
+
+.logo b {
+  color: #16a085;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #526078;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #16a085;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-weight: 700;
+}
+
+.login-btn {
+  background: transparent;
+  color: #172033;
+  padding: 12px 20px;
+}
+
+.register-btn,
+.primary-btn {
+  background: #16a085;
+  color: white;
+  padding: 13px 23px;
+  border-radius: 8px;
+}
+
+.register-btn:hover,
+.primary-btn:hover {
+  background: #117a65;
+}
+
+/* Hero */
+
+.hero {
+  min-height: 620px;
+  padding: 90px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  background: linear-gradient(120deg, #effaf8, #f7f9fc);
+}
+
+.tag {
+  color: #16a085;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 5vw, 65px);
+  line-height: 1.12;
+  margin: 25px 0;
+  color: #172033;
+}
+
+.hero h1 span {
+  color: #16a085;
+}
+
+.hero-content > p {
+  color: #68758a;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 520px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.secondary-btn {
+  background: white;
+  color: #172033;
+  padding: 13px 23px;
+  border-radius: 8px;
+  border: 1px solid #dce3ea;
+}
+
+.hero-info {
+  display: flex;
+  gap: 45px;
+  margin-top: 55px;
+}
+
+.hero-info h3 {
+  color: #16a085;
+  font-size: 22px;
+}
+
+.hero-info p {
+  color: #788397;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+/* Traffic Card */
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.traffic-card {
+  width: 100%;
+  max-width: 460px;
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 20px 60px rgba(24, 50, 70, 0.12);
+}
+
+.card-header,
+.traffic-status,
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header {
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.live-dot {
+  color: #16a085;
+  font-size: 12px;
+}
+
+.road {
+  height: 230px;
+  background: #263342;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.road-line {
+  position: absolute;
+  width: 100%;
+  border-top: 4px dashed #ffffff;
+  opacity: 0.7;
+}
+
+.car {
+  font-size: 35px;
+  z-index: 1;
+  animation: moveCar 3s infinite alternate ease-in-out;
+}
+
+.car-two {
+  animation-delay: 0.5s;
+}
+
+.car-three {
+  animation-delay: 1s;
+}
+
+.car-four {
+  animation-delay: 1.5s;
+}
+
+@keyframes moveCar {
+  from {
+    transform: translateY(-15px);
+  }
+  to {
+    transform: translateY(15px);
+  }
+}
+
+.traffic-status {
+  padding: 22px 0;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.traffic-status small,
+.card-footer small {
+  color: #8993a4;
+}
+
+.traffic-status h3 {
+  margin-top: 7px;
+  font-size: 16px;
+}
+
+.status-badge {
+  background: #e5f8f2;
+  color: #16a085;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.card-footer {
+  padding-top: 20px;
+}
+
+.card-footer h2 {
+  font-size: 18px;
+  margin-top: 8px;
+  color: #16a085;
+}
+
+/* Features */
+
+.features {
+  padding: 90px 8%;
+  background: white;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-heading > span {
+  color: #16a085;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+.section-heading p {
+  color: #788397;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.feature-card {
+  padding: 30px 23px;
+  border: 1px solid #e9eef2;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.feature-icon {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: #788397;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* About */
+
+.about {
+  padding: 90px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  background: #effaf8;
+}
+
+.about h2 {
+  font-size: 36px;
+  margin: 20px 0;
+}
+
+.about p {
+  color: #68758a;
+  line-height: 1.9;
+  max-width: 550px;
+}
+
+.about-icon {
+  text-align: center;
+  font-size: 130px;
+}
+
+/* Footer */
+
+footer {
+  padding: 45px 8%;
+  background: #172033;
+  color: white;
+  text-align: center;
+}
+
+footer .logo {
+  color: white;
+  margin-bottom: 15px;
+}
+
+footer p {
+  color: #bdc6d2;
+  margin-bottom: 15px;
+}
+
+footer small {
+  color: #8993a4;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 70px 6%;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    height: auto;
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .nav-buttons {
+    gap: 5px;
+  }
+
+  .register-btn {
+    padding: 10px 13px;
+  }
+
+  .hero {
+    padding: 55px 6%;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  .hero-info {
+    gap: 20px;
+  }
+
+  .traffic-card {
+    padding: 17px;
+  }
+
+  .road {
+    height: 180px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features,
+  .about {
+    padding: 65px 6%;
+  }
+
+  .section-heading h2,
+  .about h2 {
+    font-size: 27px;
+  }
+
+  .about-icon {
+    font-size: 90px;
+  }
+}
